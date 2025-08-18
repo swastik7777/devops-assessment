@@ -1,0 +1,35 @@
+// **Flexbox Centering**
+@mixin flex-center($direction: row, $justify: center, $align: center) {
+    display: flex;
+    flex-direction: $direction;
+    justify-content: $justify;
+    align-items: $align;
+  }
+  
+  // **Rounded Corners**
+  @mixin rounded-corners($radius: 4px) {
+    border-radius: $radius;
+  }
+  
+  // **Text Styling**
+  @mixin text-style($size: $font-size-heading, $weight: normal, $color: $color-dark-gray) {
+    font-size: $size;
+    font-weight: $weight;
+    color: $color;
+  }
+  
+  // **Button Styles**
+  @mixin button($bg-color: $color-accent, $text-color: $color-white) {
+    background-color: $bg-color;
+    color: $text-color;
+    padding: $spacing-sm $spacing-md;
+    border: none;
+    cursor: pointer;
+    @include rounded-corners(4px);
+    transition: background-color 0.3s;
+  
+    &:hover {
+      background-color: darken($bg-color, 10%);
+    }
+  }
+  

@@ -1,0 +1,27 @@
+// **Color Variables**
+$color-black: #000000; // Black (primary text or titles)
+$color-dark-gray: #333333; // Dark gray (secondary text)
+$color-gray: #999999; // Regular gray (subtle text or secondary elements)
+$color-light-gray: #E0E0E0; // Light gray (backgrounds or highlights)
+$color-white: #FFFFFF; // White (backgrounds)
+$color-accent: #FF4500; // Accent color (buttons, links, highlights)
+$color-background: #F8F8F8; // Default background color
+$color-border: #DCDCDC; // Border or separator lines
+
+// **Typography Variables**
+$font-family-base: 'Arial, sans-serif';
+$font-size-title: 20px; // Large titles
+$font-size-heading: 16px; // Headings
+$font-size-subtitle: 14px; // Subtitles or secondary text
+$font-size-caption: 12px; // Captions or fine print
+
+// **Spacing Variables**
+$spacing-xs: 4px;  // Extra small spacing
+$spacing-sm: 8px;  // Small spacing
+$spacing-md: 16px; // Medium spacing
+$spacing-lg: 24px; // Large spacing
+$spacing-xl: 32px; // Extra large spacing
+
+// **Shadows**
+$shadow-light: 0 1px 3px rgba(0, 0, 0, 0.1); // Light shadow
+$shadow-medium: 0 4px 6px rgba(0, 0, 0, 0.1); // Medium shadow

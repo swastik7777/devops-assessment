@@ -1,0 +1,39 @@
+/* APP.scss */
+* {
+  margin: 0;
+  padding: 0;
+ }
+
+ body{
+  background-color: #151D2B;
+ }
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px; /* Width of the scrollbar */
+  height: 8px; /* Height for horizontal scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #1e1e2f; /* Dark background for the track */
+  border-radius: 4px; /* Rounded edges for the track */
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #4caf50, #2196f3); /* Gradient for the thumb */
+  border-radius: 4px; /* Rounded edges for the thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, #66bb6a, #42a5f5); /* Slightly lighter gradient on hover */
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent; /* Transparent corner for consistency */
+}
+
+/* Apply to a specific container */
+.container {
+  scrollbar-width: thin; /* For Firefox - thin scrollbar */
+  scrollbar-color: #4caf50 #1e1e2f; /* Thumb and track colors for Firefox */
+}
