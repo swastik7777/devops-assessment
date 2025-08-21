@@ -126,7 +126,11 @@ def login():
     user = User.query.filter_by(email=email, is_deleted=False, is_active=True).first()
     print(f"USER: {user}")
     print(f"PASSWORD: {password}")
-    print(f"Check Pass: {user.check_password(password)}")
+    if user:
+        print(f"Check Pass: {user.check_password(password)}")
+    else:
+        print("User not found or inactive/deleted")
+
     if user and user.check_password(password):
         access_token = create_access_token(identity=user.id, expires_delta=timedelta(hours=12))  # 12 hours validity
         refresh_token = create_refresh_token(identity=user.id, expires_delta=timedelta(days=7))  # 7 days validity

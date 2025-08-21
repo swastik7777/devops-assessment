@@ -1,4 +1,5 @@
-from pydoc import text
+#from pydoc import text
+from sqlalchemy import text
 from flask import Blueprint, jsonify
 from app.extensions import db
 from datetime import datetime

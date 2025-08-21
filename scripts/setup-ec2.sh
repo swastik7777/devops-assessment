@@ -144,12 +144,12 @@ systemctl restart nginx
 
 # Create environment file template
 echo "📝 Creating environment file template..."
-cat > /opt/devops-assessment/.env.template << EOF
+cat > /opt/devops-assessment/.env << EOF
 # Database Configuration
-MYSQL_ROOT_PASSWORD=your_secure_root_password
+MYSQL_ROOT_PASSWORD=DevOps@2024#Secure
 MYSQL_DATABASE=devops_assessment
 MYSQL_USER=devops_user
-MYSQL_PASSWORD=your_secure_password
+MYSQL_PASSWORD=DevOps@2024#User
 
 # Application Secrets
 SECRET_KEY=your_very_long_and_secure_secret_key_here
@@ -161,6 +161,24 @@ REDIS_URL=redis://redis:6379/0
 # Flask Configuration
 FLASK_ENV=production
 FLASK_APP=run.py
+
+# Database URLs (Backend will use either one)
+DATABASE_URL=mysql+pymysql://devops_user:DevOps@2024@mysql:3306/devops_assessment
+SQLALCHEMY_DATABASE_URI=mysql+pymysql://devops_user:DevOps@2024@mysql:3306/devops_assessment
+
+# Email Configuration (if using)
+MAIL_SERVER=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USE_TLS=True
+MAIL_USERNAME=your_email@gmail.com
+MAIL_PASSWORD=your_app_password
+MAIL_DEFAULT_SENDER=your_email@gmail.com
+
+# JWT Configuration
+JWT_ACCESS_TOKEN_EXPIRES=900
+JWT_REFRESH_TOKEN_EXPIRES=86400
+JWT_VERIFY_SUB=False
+ 
 EOF
 
 # Setup Backstage Platform
