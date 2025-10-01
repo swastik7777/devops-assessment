@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend-deployment
+  labels:
+    app: frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: frontend 
+  template:
+    metadata:  
+      labels:
+        app: frontend   
+    spec:
+      containers:
+        - name: frontend
+          image: devops_frontend:latest
+          ports:
+            - containerPort: 80
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+          volumeMounts:
+            - mountPath: /tmp
+              name: tmp-volume
+            - mountPath: /var/tmp
+              name: var-tmp-volume
+          volumes:
+            - name: tmp-volume
+              emptyDir: {}
